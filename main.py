@@ -1,7 +1,7 @@
 print("Welcome!!!!")
 print("Let's Build a To-Do List")
 
-user_prompt="Type add, show (display), edit or exit To-Do List: "
+user_prompt="Type add, show (display), edit, complete or exit To-Do List: "
 
 todos=[]
 
@@ -14,9 +14,12 @@ while True:
             todo=input("Enter a To-do: ")
             todos.append(todo)
         case "show" | "display":
-            for tasks in todos:
+            for index,tasks in enumerate(todos):
                 tasks=tasks.title()
-                print(tasks)
+                print(f"{index+1}. {tasks}")
+        case "complete":
+            complete_todo = int(input("Enter the number of todo to complete: "))
+            todos.pop(complete_todo - 1)
         case "edit" | "change":
             number=int(input("Enter the no. of To-Do to edit: "))
             todos[number-1] = input("Enter new To-Do: ")
