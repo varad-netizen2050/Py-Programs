@@ -24,8 +24,9 @@ while True:
             number=int(input("Enter the no. of To-Do to edit: "))
             todos[number-1] = input("Enter new To-Do: ")
         case "exit":
+            print(f"Your to-do list with {len(todos)} is saved successfully")      #update: Letting user know no. of todos he entered while he exit
+            print("Bye Bye!")
             break
-        case default:
+        case _:
             print("Hey, you entered an unknown command")
 
-print("Bye Bye!*4")
