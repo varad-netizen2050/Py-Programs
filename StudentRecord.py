@@ -54,7 +54,7 @@ while True:
          edit_student = edit_student-1
          edit_studentElement = input("Enter the editing parameter (name/roll/marks): ")
          edit_studentElement = edit_studentElement.strip()
-         if edit_student < len(students) and edit_student>=0:
+         if len(students) > edit_student >= 0:
            match edit_studentElement:
              case "name":
                  new_name = input("Enter the new student name: ")

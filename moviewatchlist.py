@@ -19,7 +19,7 @@ while True:
             movies.append(current_title)
         case "show" | "display":
             if movies != []:
-                for index,movie in enumerate(movies):               #update: Using enumerate function instead of maintaining a counter variable to show position
+                for index,movie in enumerate(movies):    #update: Using enumerate function instead of maintaining a counter variable to show position
                     print(f"{index+1}. {movie}")
             else :
                 print("Your Watchlist is Empty")

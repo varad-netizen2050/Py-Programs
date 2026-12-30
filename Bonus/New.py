@@ -1,7 +1,5 @@
-files = ["1.max.txt","2.table.py","3.Presententations.txt"]
-i=1
+files = ["max.txt","table.py","Presententations.txt"]
+files.sort()
 
-for file in files:
-    file = file.replace('.','-',1)
-    print(f"{i}. {file}")
-    i = i+1
+for index,file in enumerate(files):
+    print(f"{index+1}. {file.capitalize()}")
